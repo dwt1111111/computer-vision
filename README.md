@@ -1,5 +1,20 @@
 # 计算机视觉
 
+## 第一次作业源码
+
+[运行说明](homework-01/README.md) · [依赖清单](homework-01/requirements.txt)
+
+[图像基础操作与变换](homework-01/run.py) 包括图像读写、通道处理、灰度与几何变换、图像融合和视频读取。
+
+## 第二次作业源码
+
+[运行说明](homework-02/README.md) · [依赖清单](homework-02/requirements.txt)
+
+| 实验 | 代码入口 |
+| --- | --- |
+| SIFT 特征匹配、几何筛选与双图拼接 | [stitch.py](homework-02/stitch.py) |
+| 滤波、边缘检测、PythonSIFT 与图像匹配 | [run_tasks.py](homework-02/run_tasks.py) |
+
 ## 第三次作业源码
 
 [运行说明](homework-03/README.md) · [依赖清单](homework-03/requirements.txt)
