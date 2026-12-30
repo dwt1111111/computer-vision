@@ -1,0 +1,12 @@
+[
+  {
+    "file": "keypoints.json",
+    "bytes": 468417,
+    "sha256": "550d970d70bf4cc9d0cfcc0c5f9a21a1e4ab96a07d7ef42e6fd409e78b4ac502"
+  },
+  {
+    "file": "pose.mp4",
+    "bytes": 1332887,
+    "sha256": "c3049c2e102a62586825a2ce7c385530c2275d4b63ddd8e6f7f1235e5f569d6c"
+  }
+]

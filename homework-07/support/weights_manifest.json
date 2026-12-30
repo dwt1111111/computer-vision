@@ -1,0 +1,22 @@
+[
+  {
+    "file": "01_alphapose/pretrained/fast_res50_256x192.pth",
+    "bytes": 162603012,
+    "sha256": "42808e905aa20133a89a6a2cba073265a2ce35fabe65edffd9f153ef5846b7b0"
+  },
+  {
+    "file": "02_openpose/pretrained/pose/body_25/pose_iter_584000.caffemodel",
+    "bytes": 104715850,
+    "sha256": "44e3d7ebd8c8b62d4366d67127f1b562611a9e8fd0f4f3cdeeb4bb4a6ed12be6"
+  },
+  {
+    "file": "03_i3d/pretrained/rgb_imagenet.pt",
+    "bytes": 50883138,
+    "sha256": "2609088c2e8c868187c9921c50bc225329a9057ed75e76120e0b4a397a2c7538"
+  },
+  {
+    "file": "support/pretrained/yolov5s.pt",
+    "bytes": 14808437,
+    "sha256": "8b3b748c1e592ddd8868022e8732fde20025197328490623cc16c6f24d0782ee"
+  }
+]

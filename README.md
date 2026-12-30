@@ -27,3 +27,17 @@ python detect.py --cpu --network mobile0.25 --trained_model weights/mobilenet0.2
 ### 源码来源
 
 本作业整理自课程提供的练习包和原始 Viola–Jones Notebook。相关上游项目包括 [vehicle-detection](https://github.com/tatsuyah/vehicle-detection)、[FaceNet](https://github.com/davidsandberg/facenet) 和 [Pytorch_Retinaface](https://github.com/biubug6/Pytorch_Retinaface)。各项目的原有版权和许可声明保留在相应目录或源文件中。
+
+## 第七次作业源码
+
+[运行说明](homework-07/README.md) · [共用算法](homework-07/support/engine.py) · [依赖清单](homework-07/requirements.txt)
+
+| 练习 | Notebook | Python 入口 |
+| --- | --- | --- |
+| 01 | [AlphaPose 人体姿态识别](homework-07/01_alphapose/experiment.ipynb) | [run.py](homework-07/01_alphapose/support/run.py) |
+| 02 | [OpenPose 人体姿态识别](homework-07/02_openpose/experiment.ipynb) | [run.py](homework-07/02_openpose/support/run.py) |
+| 03 | [I3D 人体行为识别](homework-07/03_i3d/experiment.ipynb) | [run.py](homework-07/03_i3d/support/run.py) |
+| 04 | [Optical Flow 光流](homework-07/04_optical_flow/experiment.ipynb) | [run.py](homework-07/04_optical_flow/support/run.py) |
+| 05 | [Kalman Filter 卡尔曼滤波](homework-07/05_kalman_filter/experiment.ipynb) | [run.py](homework-07/05_kalman_filter/support/run.py) |
+| 06 | [人体关节点卡尔曼跟踪](homework-07/06_body_joint_kalman/experiment.ipynb) | [run.py](homework-07/06_body_joint_kalman/support/run.py) |
+| 07 | [YOLOv5 与 Deep SORT](homework-07/07_yolov5_deepsort/experiment.ipynb) | [run.py](homework-07/07_yolov5_deepsort/support/run.py) |

@@ -1,0 +1,17 @@
+[
+  {
+    "file": "person-1.jpg",
+    "bytes": 230425,
+    "sha256": "146520b06866c3b199697a6525a3d3d86cd6a5a99d175d7fc887319fafd7b62c"
+  },
+  {
+    "file": "person-2.jpg",
+    "bytes": 107714,
+    "sha256": "39df957040ee07907626207f3f80ae92e599b7b871034b1c4d677eda06a8bf1a"
+  },
+  {
+    "file": "pose.mp4",
+    "bytes": 1332887,
+    "sha256": "c3049c2e102a62586825a2ce7c385530c2275d4b63ddd8e6f7f1235e5f569d6c"
+  }
+]

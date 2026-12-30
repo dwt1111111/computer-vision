@@ -1,0 +1,12 @@
+[
+  {
+    "file": "archery.mp4",
+    "bytes": 549197,
+    "sha256": "8d029ab048f571b136a8c0afddbbac022606022ca95307a78655dbde9735a562"
+  },
+  {
+    "file": "basketball.mp4",
+    "bytes": 97278,
+    "sha256": "762e1ce151d0f6a0354caef562fe71b15d4e3cb79d27b4fb3c6a95d5e5f7fcb2"
+  }
+]
