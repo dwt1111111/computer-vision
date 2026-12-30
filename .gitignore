@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.env
+*.zip
+*.mp4
+*.pth
+*.pb
+*.npy
+*.pickle
+training-data/
+dataset/
+detection_results/
