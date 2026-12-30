@@ -1,5 +1,16 @@
 # 计算机视觉
 
+## 第五次作业源码
+
+[运行说明](homework-05/README.md) · [报告配套运行脚本](homework-05/run_models.py)
+
+| 练习 | Python 入口 | 主要内容 |
+| --- | --- | --- |
+| 一 | [Faster R-CNN](homework-05/src/py-faster-rcnn-master/course_support/fasterrcnn_course.py) | 读取 COCO 标注，检测车辆、行人和猫 |
+| 二 | [Mask R-CNN](homework-05/src/Mask_RCNN-master/course_support/run_inference.py) | 实例分割与 Shapes 训练 |
+| 三 | [YOLO v3](homework-05/src/yolo_v3-master/course_support/run_inference.py) | 多尺度检测与单批训练 |
+| 四（选做） | [YOLO v1](homework-05/src/05-YOLOv1/demo_cpu.py) | 网格编码、前向损失与真实标签绘制 |
+
 ## 第六次作业源码
 
 四个练习按上机指导书的顺序放在 [homework-06](homework-06) 目录下。

@@ -1,0 +1,13 @@
+*.h5
+*.weights
+*.pth
+*.pth.tar
+course_predictions/
+course_predictions.json
+inference_image_list.json
+outputs/
+demo_labelled.png
+*_prediction.jpg
+*_prediction.json
+shapes_*logs/
+shapes_training_report.json
