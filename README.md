@@ -1,5 +1,19 @@
 # 计算机视觉
 
+## 第三次作业源码
+
+[运行说明](homework-03/README.md) · [依赖清单](homework-03/requirements.txt)
+
+| 类型 | 练习 | 代码入口 |
+| --- | --- | --- |
+| 必做 | 视觉词袋模型图像分类 | [run_reference_bow.py](homework-03/run_reference_bow.py) |
+| 必做 | LeNet 手写数字识别 | [train_lenet_main.py](homework-03/train_lenet_main.py) |
+| 必做 | CIFAR100 ResNet18 图像分类 | [train_cifar.py](homework-03/train_cifar.py) |
+| 课后作业，单独提交 | SIFT、ORB 与联合特征比较 | [bow_experiment.py](homework-03/bow_experiment.py) |
+| 选做 | LeNet 网络结构对比 | [train_lenet.py](homework-03/train_lenet.py) |
+
+配套提供单图预测、红色笔画预处理、模型导出和本机识别网页，具体命令见第三次作业目录。
+
 ## 第四次作业源码
 
 [运行说明与依赖](homework-04/README.md)
