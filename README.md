@@ -1,5 +1,18 @@
 # 计算机视觉
 
+## 第四次作业源码
+
+[运行说明与依赖](homework-04/README.md)
+
+| 练习 | Python 入口 | 主要内容 |
+| --- | --- | --- |
+| 一 | [二维 Mean Shift](homework-04/task1.py) | 比较邻域半径及新增样本对聚类中心的影响 |
+| 二 | [三维 Mean Shift](homework-04/task2.py) | 比较样本标准差、带宽，并完成图像分割选做题 |
+| 三 | [SLIC 超像素](homework-04/task3.py) | 比较超像素数量、紧致度与迭代过程 |
+| 四 | [Canny 边缘检测](homework-04/task4.py) | 展示处理步骤、平滑参数和双阈值的影响 |
+| 五 | [转置卷积](homework-04/task5.py) | 比较步长、卷积核大小及权重对输出矩阵的影响 |
+| 六 | [FCN 示例片段](homework-04/task6_example.py) | 在课程 Notebook 中构建、训练和评估三种 FCN |
+
 ## 第五次作业源码
 
 [运行说明](homework-05/README.md) · [报告配套运行脚本](homework-05/run_models.py)
